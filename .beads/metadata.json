@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "serve_token_expiry",
+  "project_id": "de091c83-492b-458b-a5fe-5ea229138f5f"
+}
